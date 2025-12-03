@@ -1,6 +1,6 @@
 # LearnWord 隱私權政策
 
-**最後更新日期：2024 年 12 月**
+**最後更新日期：2025 年 12 月**
 
 ---
 
@@ -75,7 +75,7 @@ LearnWord 適合所有年齡層使用，包括兒童。由於我們不收集任�
 
 # LearnWord Privacy Policy
 
-**Last Updated: December 2024**
+**Last Updated: December 2025**
 
 ---
 
@@ -138,7 +138,7 @@ If we make any changes to this Privacy Policy, we will post the updated version 
 
 If you have any questions about this Privacy Policy, please contact us:
 
-📧 Email: [Your Email Address]
+📧 Email: sphere889889@gmail.com
 
 ---
 
